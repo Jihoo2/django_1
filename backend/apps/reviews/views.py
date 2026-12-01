@@ -2,7 +2,6 @@ from rest_framework.viewsets import ViewSet
 
 
 class ReviewViewSet(ViewSet):
-
     def list(self, request):
         pass
 
